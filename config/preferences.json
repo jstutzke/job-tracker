@@ -1,0 +1,38 @@
+
+{
+    "job_titles": [
+        "cybersecurity analyst",
+        "information security analyst",
+        "security engineer",
+        "SOC analyst",
+        "technology analyst",
+        "cyber risk analyst",
+        "vulnerability management analyst",
+        "software engineer",
+        "application security analyst",
+        "network security analyst",
+        "technology risk consultant",
+        "cyber threat intelligence analyst",
+        "systems engineer",
+        "identity and access management analyst",
+        "digital forensics analyst"
+    ],
+    "locations": [
+        "New Jersey",
+        "New York",
+        "NJ",
+        "NY"
+    ],
+    "excluded_title_keywords": [
+        "senior",
+        "principal",
+        "director",
+        "manager",
+        "staff",
+        "internship"
+    ],
+    "max_experience_years": 2,
+    "graduation_year": 2027,
+    "exclude_required_certifications": true
+}
+
