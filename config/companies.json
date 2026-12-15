@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Cloudflare",
+        "board_token": "cloudflare",
+        "platform": "greenhouse"
+    },
+    {
+        "name": "Datadog",
+        "board_token": "datadog",
+        "platform": "greenhouse"
+    },
+    {
+        "name": "MongoDB",
+        "board_token": "mongodb",
+        "platform": "greenhouse"
+    },
+    {
+        "name": "Stripe",
+        "board_token": "stripe",
+        "platform": "greenhouse"
+    },
+    {
+        "name": "Figma",
+        "board_token": "figma",
+        "platform": "greenhouse"
+    }
+]
