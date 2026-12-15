@@ -1,0 +1,150 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+
+header {
+    background-color: #142238;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.stat-card p {
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Search bar */
+
+.filters {
+    margin-bottom: 25px;
+}
+
+#search-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+/* Job listings */
+
+#job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.job-card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.job-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.job-company {
+    font-weight: bold;
+}
+
+.job-location {
+    color: #64748b;
+}
+
+.job-source {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Application link */
+
+.apply-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.apply-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+}
