@@ -24,13 +24,19 @@
         "NY"
     ],
     "excluded_title_keywords": [
-        "senior",
-        "principal",
-        "director",
-        "manager",
-        "staff",
-        "internship"
-    ],
+    "senior",
+    "sr",
+    "principal",
+    "director",
+    "manager",
+    "staff",
+    "internship",
+    "intern",
+    "lead",
+    "distinguished",
+    "VP",
+    "vice president"
+],
     "max_experience_years": 2,
     "graduation_year": 2027,
     "exclude_required_certifications": true
