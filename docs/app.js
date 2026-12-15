@@ -4,6 +4,41 @@ let jobStatuses = JSON.parse(
     localStorage.getItem("jobStatuses") || "{}"
 );
 
+
+function populateFilters() {
+    const companyFilter =
+        document.getElementById("company-filter");
+
+    const locationFilter =
+        document.getElementById("location-filter");
+
+    const companies = [
+        ...new Set(allJobs.map(job => job.company))
+    ].sort();
+
+    const locations = [
+        ...new Set(allJobs.map(job => job.location))
+    ].sort();
+
+    for (const company of companies) {
+        const option = document.createElement("option");
+
+        option.value = company;
+        option.textContent = company;
+
+        companyFilter.appendChild(option);
+    }
+
+    for (const location of locations) {
+        const option = document.createElement("option");
+
+        option.value = location;
+        option.textContent = location;
+
+        locationFilter.appendChild(option);
+    }
+}
+
 async function loadJobs() {
     try {
         const response = await fetch("./jobs.json");
@@ -14,8 +49,9 @@ async function loadJobs() {
 
         allJobs = await response.json();
 
-        updateStats(allJobs);
-        displayJobs(allJobs);
+       populateFilters();
+       updateStats(allJobs);
+       applyFilters();
 
     } catch (error) {
         console.error("Error loading jobs:", error);
@@ -69,6 +105,7 @@ function updateJobStatus(jobId, status) {
     );
 
     updateStats(allJobs);
+    applyFilters();
 }
 
 
@@ -110,7 +147,13 @@ function displayJobs(jobs) {
 
     jobList.replaceChildren();
 
-    status.textContent = `${jobs.length} jobs found`;
+    status.textContent =
+    `${jobs.length} of ${allJobs.length} jobs found`;
+
+    if (jobs.length === 0) {
+        status.textContent =
+            "No jobs match your current filters.";
+    }
 
     for (const job of jobs) {
         const card = document.createElement("article");
@@ -157,26 +200,117 @@ function displayJobs(jobs) {
     }
 }
 
-function searchJobs() {
+
+function sortJobs(jobs, sortBy) {
+    switch (sortBy) {
+        case "newest":
+            jobs.sort((a, b) =>
+                (Date.parse(b.updated_at) || 0) -
+                (Date.parse(a.updated_at) || 0)
+            );
+            break;
+
+        case "oldest":
+            jobs.sort((a, b) =>
+                (Date.parse(a.updated_at) || 0) -
+                (Date.parse(b.updated_at) || 0)
+            );
+            break;
+
+        case "title":
+            jobs.sort((a, b) =>
+                a.title.localeCompare(b.title)
+            );
+            break;
+
+        case "company":
+            jobs.sort((a, b) =>
+                a.company.localeCompare(b.company)
+            );
+            break;
+    }
+
+    return jobs;
+}
+
+function applyFilters() {
     const query = document
         .getElementById("search-input")
-        .value
-        .toLowerCase()
-        .trim();
+        .value.toLowerCase().trim();
+
+    const company = document
+        .getElementById("company-filter").value;
+
+    const location = document
+        .getElementById("location-filter").value;
+
+    const status = document
+        .getElementById("status-filter").value;
+
+    const sortBy = document
+        .getElementById("sort-filter").value;
 
     const filtered = allJobs.filter(job => {
-        return (
+        const jobStatus =
+            jobStatuses[job.id] || "Not Applied";
+
+        const matchesSearch =
             job.title.toLowerCase().includes(query) ||
             job.company.toLowerCase().includes(query) ||
-            job.location.toLowerCase().includes(query)
+            job.location.toLowerCase().includes(query);
+
+        const matchesCompany =
+            company === "" || job.company === company;
+
+        const matchesLocation =
+            location === "" || job.location === location;
+
+        const matchesStatus =
+            status === "" || jobStatus === status;
+
+        return (
+            matchesSearch &&
+            matchesCompany &&
+            matchesLocation &&
+            matchesStatus
         );
     });
 
+    sortJobs(filtered, sortBy);
     displayJobs(filtered);
 }
 
+function resetFilters() {
+    document.getElementById("search-input").value = "";
+    document.getElementById("company-filter").value = "";
+    document.getElementById("location-filter").value = "";
+    document.getElementById("status-filter").value = "";
+    document.getElementById("sort-filter").value = "newest";
+
+    applyFilters();
+}
+
+
+
 document
     .getElementById("search-input")
-    .addEventListener("input", searchJobs);
+    .addEventListener("input", applyFilters);
+
+const filterIds = [
+    "company-filter",
+    "location-filter",
+    "status-filter",
+    "sort-filter"
+];
+
+for (const id of filterIds) {
+    document
+        .getElementById(id)
+        .addEventListener("change", applyFilters);
+}
+
+document
+    .getElementById("reset-filters")
+    .addEventListener("click", resetFilters);
 
 loadJobs();

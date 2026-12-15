@@ -38,6 +38,7 @@
             </div>
         </section>
 
+        
         <section class="filters">
             <input
                 type="search"
@@ -45,7 +46,53 @@
                 placeholder="Search jobs, companies, or locations..."
                 aria-label="Search jobs"
             >
+
+            <div class="filter-controls">
+
+                <div class="filter-group">
+                    <label for="company-filter">Company</label>
+                    <select id="company-filter">
+                        <option value="">All Companies</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="location-filter">Location</label>
+                    <select id="location-filter">
+                        <option value="">All Locations</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="status-filter">Application Status</label>
+                    <select id="status-filter">
+                        <option value="">All Statuses</option>
+                        <option value="Not Applied">Not Applied</option>
+                        <option value="Saved">Saved</option>
+                        <option value="Applied">Applied</option>
+                        <option value="Interviewing">Interviewing</option>
+                        <option value="Rejected">Rejected</option>
+                        <option value="Offer Received">Offer Received</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="sort-filter">Sort By</label>
+                    <select id="sort-filter">
+                        <option value="newest">Recently Updated</option>
+                        <option value="oldest">Oldest Updated</option>
+                        <option value="title">Job Title (A-Z)</option>
+                        <option value="company">Company Name (A-Z)</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button id="reset-filters" type="button">
+                Reset Filters
+            </button>
         </section>
+
 
         <section class="results">
             <h2>Job Listings</h2>
