@@ -1,5 +1,9 @@
 let allJobs = [];
 
+let jobStatuses = JSON.parse(
+    localStorage.getItem("jobStatuses") || "{}"
+);
+
 async function loadJobs() {
     try {
         const response = await fetch("./jobs.json");
@@ -21,6 +25,7 @@ async function loadJobs() {
     }
 }
 
+
 function updateStats(jobs) {
     document.getElementById("job-count").textContent =
         jobs.length;
@@ -31,8 +36,73 @@ function updateStats(jobs) {
 
     document.getElementById("company-count").textContent =
         companies.size;
+
+    const statuses = Object.values(jobStatuses);
+
+    const applied = statuses.filter(status =>
+        [
+            "Applied",
+            "Interviewing",
+            "Rejected",
+            "Offer Received"
+        ].includes(status)
+    ).length;
+
+    const saved = statuses.filter(status =>
+        status === "Saved"
+    ).length;
+
+    document.getElementById("applied-count").textContent =
+        applied;
+
+    document.getElementById("saved-count").textContent =
+        saved;
 }
 
+
+function updateJobStatus(jobId, status) {
+    jobStatuses[jobId] = status;
+
+    localStorage.setItem(
+        "jobStatuses",
+        JSON.stringify(jobStatuses)
+    );
+
+    updateStats(allJobs);
+}
+
+
+function createStatusDropdown(job) {
+    const dropdown = document.createElement("select");
+    dropdown.className = "status-dropdown";
+    dropdown.setAttribute("aria-label", "Application status");
+
+    const statuses = [
+        "Not Applied",
+        "Saved",
+        "Applied",
+        "Interviewing",
+        "Rejected",
+        "Offer Received"
+    ];
+
+    for (const status of statuses) {
+        const option = document.createElement("option");
+
+        option.value = status;
+        option.textContent = status;
+
+        dropdown.appendChild(option);
+    }
+
+    dropdown.value = jobStatuses[job.id] || "Not Applied";
+
+    dropdown.addEventListener("change", () => {
+        updateJobStatus(job.id, dropdown.value);
+    });
+
+    return dropdown;
+}
 
 function displayJobs(jobs) {
     const jobList = document.getElementById("job-list");
@@ -79,6 +149,9 @@ function displayJobs(jobs) {
         } catch (error) {
             console.warn("Invalid job URL:", job.url);
         }
+
+        const dropdown = createStatusDropdown(job);
+        card.appendChild(dropdown);
 
         jobList.appendChild(card);
     }
