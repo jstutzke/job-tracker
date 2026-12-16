@@ -27,20 +27,20 @@
         "source": "Greenhouse"
     },
     {
-        "id": "MongoDB-8351199",
-        "company": "MongoDB",
-        "title": "Software Engineer 3, Atlas Clusters Platform",
-        "location": "New York City",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
-        "updated_at": "2026-12-08T14:28:38-05:00",
-        "source": "Greenhouse"
-    },
-    {
         "id": "MongoDB-8089859",
         "company": "MongoDB",
         "title": "Software Engineer 3, Atlas Clusters Platform",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
+        "updated_at": "2026-12-08T14:28:38-05:00",
+        "source": "Greenhouse"
+    },
+    {
+        "id": "MongoDB-8351199",
+        "company": "MongoDB",
+        "title": "Software Engineer 3, Atlas Clusters Platform",
+        "location": "New York City",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
         "updated_at": "2026-12-08T14:28:38-05:00",
         "source": "Greenhouse"
     },
@@ -68,7 +68,7 @@
         "title": "Security Engineer, Bridge",
         "location": "SF, New York, Seattle",
         "url": "https://stripe.com/jobs/search?gh_jid=7776179",
-        "updated_at": "2026-11-19T12:12:20-05:00",
+        "updated_at": "2026-12-15T17:31:42-05:00",
         "source": "Greenhouse"
     },
     {
@@ -77,7 +77,7 @@
         "title": "Software Engineer, New Grad",
         "location": "San Francisco, Seattle, New York",
         "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-        "updated_at": "2026-11-19T12:12:23-05:00",
+        "updated_at": "2026-12-15T17:31:45-05:00",
         "source": "Greenhouse"
     },
     {
@@ -86,7 +86,7 @@
         "title": "Software Engineer, Revenue and Financial Automation",
         "location": "San Francisco, New York City, Seattle, Chicago, US-Remote",
         "url": "https://stripe.com/jobs/search?gh_jid=8127182",
-        "updated_at": "2026-11-19T12:12:23-05:00",
+        "updated_at": "2026-12-15T17:31:44-05:00",
         "source": "Greenhouse"
     },
     {
@@ -95,7 +95,7 @@
         "title": "Software Engineer, Secure Devices",
         "location": "New York, New York ",
         "url": "https://stripe.com/jobs/search?gh_jid=7982720",
-        "updated_at": "2026-11-25T14:18:42-05:00",
+        "updated_at": "2026-12-15T17:31:43-05:00",
         "source": "Greenhouse"
     },
     {
@@ -104,7 +104,7 @@
         "title": "Software Engineer, Terminal Developer Productivity",
         "location": "US - San Francisco, Seattle, New York City",
         "url": "https://stripe.com/jobs/search?gh_jid=8318506",
-        "updated_at": "2026-12-08T17:29:44-05:00",
+        "updated_at": "2026-12-15T17:31:49-05:00",
         "source": "Greenhouse"
     },
     {
