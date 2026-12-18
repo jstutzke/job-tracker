@@ -5,7 +5,7 @@
         "title": "Software Engineer 2, Atlas Growth Partner Integrations",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
-        "updated_at": "2026-12-15T15:49:31-05:00",
+        "updated_at": "2026-12-18T09:43:08-05:00",
         "source": "Greenhouse"
     },
     {
@@ -14,7 +14,7 @@
         "title": "Software Engineer 3, Agentic Integrations",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
-        "updated_at": "2026-12-08T14:28:38-05:00",
+        "updated_at": "2026-12-18T10:07:55-05:00",
         "source": "Greenhouse"
     },
     {
@@ -23,16 +23,7 @@
         "title": "Software Engineer 3, Atlas Agent Engine",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
-        "updated_at": "2026-12-08T14:28:38-05:00",
-        "source": "Greenhouse"
-    },
-    {
-        "id": "MongoDB-8089859",
-        "company": "MongoDB",
-        "title": "Software Engineer 3, Atlas Clusters Platform",
-        "location": "New York City",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
-        "updated_at": "2026-12-08T14:28:38-05:00",
+        "updated_at": "2026-12-18T09:44:17-05:00",
         "source": "Greenhouse"
     },
     {
@@ -41,7 +32,16 @@
         "title": "Software Engineer 3, Atlas Clusters Platform",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
-        "updated_at": "2026-12-08T14:28:38-05:00",
+        "updated_at": "2026-12-18T10:02:52-05:00",
+        "source": "Greenhouse"
+    },
+    {
+        "id": "MongoDB-8089859",
+        "company": "MongoDB",
+        "title": "Software Engineer 3, Atlas Clusters Platform",
+        "location": "New York City",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
+        "updated_at": "2026-12-18T10:03:31-05:00",
         "source": "Greenhouse"
     },
     {
@@ -50,7 +50,7 @@
         "title": "Software Engineer 3, Atlas Clusters Workload Management",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
-        "updated_at": "2026-12-08T14:28:38-05:00",
+        "updated_at": "2026-12-18T10:06:07-05:00",
         "source": "Greenhouse"
     },
     {
@@ -59,7 +59,7 @@
         "title": "Software Engineer 3, Billing Platform",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
-        "updated_at": "2026-12-09T10:12:04-05:00",
+        "updated_at": "2026-12-18T09:43:30-05:00",
         "source": "Greenhouse"
     },
     {
