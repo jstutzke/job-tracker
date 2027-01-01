@@ -9,15 +9,6 @@
         "source": "Greenhouse"
     },
     {
-        "id": "MongoDB-8348102",
-        "company": "MongoDB",
-        "title": "Software Engineer 3, Agentic Integrations",
-        "location": "New York City",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
-        "updated_at": "2026-12-29T13:00:27-05:00",
-        "source": "Greenhouse"
-    },
-    {
         "id": "MongoDB-8366703",
         "company": "MongoDB",
         "title": "Software Engineer 3, Atlas Agent Engine",
@@ -27,20 +18,20 @@
         "source": "Greenhouse"
     },
     {
-        "id": "MongoDB-8089859",
-        "company": "MongoDB",
-        "title": "Software Engineer 3, Atlas Clusters Platform",
-        "location": "New York City",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
-        "updated_at": "2026-12-22T09:28:14-05:00",
-        "source": "Greenhouse"
-    },
-    {
         "id": "MongoDB-8351199",
         "company": "MongoDB",
         "title": "Software Engineer 3, Atlas Clusters Platform",
         "location": "New York City",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
+        "updated_at": "2026-12-22T09:28:14-05:00",
+        "source": "Greenhouse"
+    },
+    {
+        "id": "MongoDB-8089859",
+        "company": "MongoDB",
+        "title": "Software Engineer 3, Atlas Clusters Platform",
+        "location": "New York City",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
         "updated_at": "2026-12-22T09:28:14-05:00",
         "source": "Greenhouse"
     },
